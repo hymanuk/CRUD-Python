@@ -1,0 +1,8 @@
+.venv/
+.buildenv/
+build_tmp/
+dist/
+*.spec
+__pycache__/
+*.pyc
+src/data/backup/
