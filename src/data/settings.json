@@ -1,0 +1,10 @@
+{
+  "theme": "Dark",
+  "scale": 90,
+  "store_name": "Toko Saya",
+  "daily_target": 500000,
+  "low_stock": 5,
+  "address": "",
+  "receipt_note": "Terima kasih atas kunjungan Anda!",
+  "geometry": "1380x778"
+}
